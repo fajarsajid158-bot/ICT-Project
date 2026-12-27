@@ -1,0 +1,311 @@
+*{
+margin:0;
+padding:0;
+box-sizing: border-box;
+}
+body{
+    background-color: lavenderblush;
+    color: rgb(2, 36, 2);
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+.f{
+    background-image:url("images/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 280px;
+}
+.f-text{
+    text-align: center;
+    padding: 45px 20px;
+}
+.f-text h1{
+    color: lavenderblush;
+    font-size: 36px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px black;
+}
+.f nav{
+    display: flex;
+    justify-content: flex-end;
+    gap: 25px;
+    padding: 20px 30px;
+}
+.f nav a{
+    color: white;
+    text-decoration: none;
+     text-shadow: 2px 2px 4px black;
+}
+main{
+    margin:40px;
+    padding:20px
+}
+main h2{
+    margin-bottom:25px;
+    color: #70465a;
+}
+main p{
+    margin-bottom:20px;
+    line-height:1.6;
+}
+footer{
+    background-color: #344e41;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    font-size: 15px;
+}
+.about-content{
+    display: flex;
+    padding: 30px;
+    align-items: center;
+    gap: 30px;
+    margin: 30px;
+    border-radius: 15px;
+    background-color: #f2e3e7;
+}
+.about-content img{
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+}
+.about-text{
+    flex:1;
+    background-color: lavenderblush;
+    padding: 25px;
+    border-radius: 12px;
+    margin-right: 20px;
+}
+.about-text h3{
+    color: palevioletred;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+.about-content img{
+    border-radius: 15px;
+}
+.mission-card{
+    background-color: #f2e3e7;
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 25px;
+}
+.mission-card h3{
+    color: #344e41;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+.mission-card p{
+    color: #333333;
+    font-size: 17px;
+    line-height: 1.8;
+}
+.offer-card{
+    background-color: #f2e3e7;
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 25px;
+}
+.offer-card h3{
+    color: #344e41;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+.offer-card p{
+    color: #333333;
+    font-size: 17px;
+    line-height: 1.8;
+}
+.about-content,
+.mission-card,
+.offer-card{
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.flower-container{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+.flower-card{
+    background-color: #f2e3e7;
+    width: 230px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+.flower-card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.flower-card h3{
+    color: #344e41;
+    font-size: 22px;
+    margin: 15px 0 10px;
+}
+.flower-card p{
+    color: #333333;
+    font-size: 15px;
+    line-height: 1.6;
+}
+.growing-list{
+    padding-left: 1000px;
+    margin: 25 px auto;
+    padding-left: 35px;
+}
+.growing-list li{
+    padding-left: 10px;
+}
+.growing-list p{
+    text-align: justify;
+}
+
+.step-text h3{
+    color: #344e41;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+.step-text p{
+    color: #333333;
+    font-size: 16px;
+    line-height: 1.8;
+}
+.growing-step img{
+    width: 270px;
+    margin-left: 5%;
+    height: 220px;
+    object-fit: fill;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+.soil-table{
+    width: 80%;
+    border-collapse: collapse;
+    margin: 20px 40px;
+     margin-left: 5%;
+    background-color: whitesmoke;
+}
+.soil-table th{
+    background-color: #344e41;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+.soil-table td{
+    padding: 15px;
+    border: 1px solid #d8a7b1;
+    color: #333333;
+}
+.soil-table tr:nth-child(even) {
+    background-color:#f2e3e7;
+}
+.care-list{
+    padding-left: 40px;
+    margin-top: 30px;
+}
+.care-item{
+    margin-bottom: 30px;
+}
+.care-item p{
+    background-color: #fce4ec;
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 8px;
+}
+.gallery-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+.gallery-item{
+    width: 280px;
+    height: 230px;
+    overflow: hidden;
+    border-radius: 15px;
+
+}
+.gallery-item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.contact-info,
+.contact-form,
+.social-links {
+    background-color: #F2E3E7;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info h3,
+.contact-form h3,
+.social-links h3 {
+    color: #344E41;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.contact-info p,
+.social-links p {
+    color: rgb(2, 36, 2);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form label {
+    color: #344E41;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D8A7B1;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.contact-form input[type="submit"] {
+    background-color: #344E41;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    width: 180px;
+    border: none;
+}
+.social-links a {
+    display: inline-block;
+    background-color: #344E41;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    margin: 10px 10px 0 0;
+}
+
+.social-links a:hover {
+    background-color: #A3B18A;
+    color: #344E41;
+}
